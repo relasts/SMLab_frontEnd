@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Roboto, Helvetica Neue Light, Helvetica Neue, Helvetica, Arial, Lucida Grande, sans-serif;
+}
+
+/*scrollbar*/
+div {
+    scrollbar-width: thin;
+    /*scrollbar-color: #2196F3 transparent;*/
+}
+div::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+div::-webkit-scrollbar-track {
+    /*background-color: grey;*/
+}
+div::-webkit-scrollbar-thumb {
+    background-color: #2196F3;
+}
+
+
+
+.table-data {
+    padding: 1rem;
+    overflow-x: auto;
+    width: calc(100vw - 2rem);
+}
+.table-up-search {
+    display: flex;
+    gap: 1.5rem;
+    padding-left: 1rem;
+}
+.table-up-search label {
+    margin-right: 0.6rem;
+}
+.add-button-up-table {
+    padding-right: 1rem;
+    display: flex;
+    justify-content: end;
+}
